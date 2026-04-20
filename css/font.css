@@ -1,0 +1,14 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css?family=East+Sea+Dokdo|Nanum+Pen+Script");
+
+html,
+input,
+button {
+  font-family: "East Sea Dokdo", sans-serif;
+}
+
+h2+p,
+h3+p,
+.ko {
+  font-family: "Nanum Pen Script"
+}
